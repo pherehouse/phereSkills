@@ -1,0 +1,4 @@
+interface:
+  display_name: "PRD Go"
+  short_description: "基于 SDD、EARS 与意图门禁编写人机共读、可验收的 AI 产品 PRD"
+  default_prompt: "使用 $prd-go 为这个需求对齐意图并编写可供产品、UI、开发、测试和 Agent 协作的 PRD。"
