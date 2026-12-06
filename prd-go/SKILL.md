@@ -29,7 +29,7 @@ description: 编写、补全、改写或审核 AI 产品与数字产品需求文
 ## 路由
 
 - **功能 PRD（默认）**：单业务闭环，阅读 [功能 PRD 规范](references/concise-prd.md)。
-- **涉及 AI / Agent 能力**：叠加阅读 [AI 功能补充规范](references/ai-prd.md)。
+- **功能 PRD 涉及 AI / Agent 能力**：在功能 PRD 基础上叠加阅读 [AI 功能补充规范](references/ai-prd.md)。
 - **主 PRD**：产品或版本总纲、全局规则与功能索引，阅读 [主 PRD 规范](references/full-prd.md)。
 - **主 PRD + 功能 PRD**：主 PRD 管产品级结论与索引，功能 PRD 管交互、字段、状态、AI 行为与验收，互相引用，不重复规则。
 - **意图对齐 / 一页纸 Intent**：想法模糊需收敛，或用户要求先写一页纸意图文档，阅读 [意图对齐规范](references/intent.md)。
